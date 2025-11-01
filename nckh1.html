@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+* /*chọn tất cả các thẻ html*/ {
+    margin: 0; /*xóa khoảng cách bên ngoài của tất cả các thẻ*/
+    padding: 0; /*xóa khoảng cách bên trong*/
+    box-sizing: border-box; /*căn layout, kích thước*/
+    font-family: sans-serif; /*Đặt font chữ mặc định*/
+}
+.navbar {
+    display: flex; /*hiện thị menu ngang*/
+    justify-content: space-between; /*đẩy logo sang trái menu sang phải*/
+    padding: 15px 30px; /*khoảng cách*/
+}
+.menu {
+    list-style: none; /*xóa dấu chấm*/
+    display: flex; /*hiện thị menu nằm ngang*/
+    gap: 25px; /*khoảng cách giữa các mục menu*/
+}
+.menu a {
+    text-decoration: none; /*xóa gạch chân ở link*/
+    color: black;
+}
+.dropdown {
+    position: relative; /*dính vào menu cha*/
+}
+.dropdown-menu {
+    display: none; /*ẩn menu con ban đầu đi*/
+    position: absolute; /*giúp menu con ở dưới cha*/
+    top: 100%; /*đặt vi trí menu dưới nút services*/
+    background: white; /*màu nền trắng*/
+    padding: 10px 0; /*khoảng cách trong menu*/
+    list-style: none; /*bỏ dấu chấm*/
+    border: 1px solid #ccc; /*viền xam mỏng quanh menu*/
+    width: 120px; /*chiều rộng menu con*/
+}
+.dropdown-menu li {
+    padding: 8px 12px; /*thêm khoảng cách cho từng dòng*/
+}
+.dropdown-menu li:hover {
+    background: lightgray; /*di chuuotoj vào thì đổi màu*/
+}
+.dropdown:hover .dropdown-menu {
+    display: block; /*menu con hiện lên*/
+}
+.banner {
+    text-align: center; /*căn giữa*/
+    padding: 120px 20px; /*khoảng cách trong*/
+    background: #eee; /*màu nền*/
+}
+.banner h1 {
+    font-size: 40px; /*cỡ chữ*/
+    margin-bottom: 10px; /*khoảng trống dưới chữ*/
+}
+.banner p {
+    margin-bottom: 20px; /*khoảng chữ bên dưới*/
+}
+.banner button {
+    padding: 10px 25px; /*tạo kích thước*/
+    border: 1px solid black; /*viền đen*/
+    background: none; /*nền trong suốt*/
+    cursor: pointer; /*di chuột vào hiện bàn tay*/
+}
+.news {
+    max-width: 1000px; /* thu nhỏ khung */
+    margin: 0 auto; /* căn giữa */
+    padding: 30px 20px;  /*khoảng cách trong*/
+    text-align: left ;/*căn trái*/
+    background-color: white;/*màu nền*/
+}
+.news h2 {
+    font-size: 32px; /*cỡ chữ*/
+    margin-bottom: 30px; /*khoảng cách bên dưới*/
+    letter-spacing: 2px; /*chữ cách nhau*/
+}
+.news-container {
+    display: flex; /*xếp 3 khối nằm ngang*/
+    gap: 25px; /*khoảng cách giữa 3 khối*/
+    justify-content: center; /*căn giữa toàn bộ 3 khối*/
+    padding: 0 50px; /*chừa khoảng trống*/
+}
+.news-box {
+    width: 30%; /*tin tức rộng*/
+    text-align: left; /*chữ căn trái*/
+}
+.news-box img {
+    width: 100%; /*ảnh rộng bằng khung*/
+    height: 180px; /*chiều cao*/
+    object-fit: cover; /*chỉnh cho đẹp*/
+    border-radius: 5px; /*bo góc*/
+}
+.news-box h3 {
+    margin: 10px 0; /*tạo kc trên dưới*/
+    font-size: 18px; /*cỡ chữ*/
+    font-weight: bold; /*chữ đậm*/
+}
+.news-box p {
+    color: #555; /*màu chữ*/
+    font-size: 14px; /*cỡ chữ*/
+    line-height: 1.5; /*khoảng cách các dòng*/
+}
+.news-box a {
+    color: crimson; /*link báo*/
+    text-decoration: none; /*xóa gách chân*/
+}
+</style>
+
+<body>
+    <div class="navbar">
+        <div class="logo">HD NEWS TEMPLATE</div>
+        <ul class="menu">
+            <li class="dropdown">
+                <a href="#">Services</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Service 1</a></li>
+                    <li><a href="#">Service 2</a></li>
+                    <li><a href="#">Service 3</a></li>
+                </ul>
+            </li>
+            <li><a href="#">About Us</a></li>
+        </ul>
+    </div>
+    <div class="banner">
+        <h1>HTML NEWS TEMPLATE</h1>
+        <p>Morbi ultricies tincidunt odio ut efficitur. Fusce suscipit ultricies metus, eu hendrerit massa pharetra eu.</p>
+        <button>FREE DOWNLOAD</button>
+        <section class="news">
+  <h2>LATEST NEWS</h2>
+
+  <div class="news-container">
+    <div class="news-box">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2" alt="">
+        <h3>Vivamus Odio Risus</h3>
+        <p>Morbi ultricies tincidunt odio ut efficitur. Fusce suscipit ultricies metus, eu hendrerit massa pharetra eu. 
+        <a href="#">Learn more...</a></p>
+    </div>
+    <div class="news-box">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="">
+        <h3>Take a Closer Look</h3>
+        <p>Etiam fringilla purus ut rutrum lobortis. Nullam varius leo sed leo pharetra, ut elementum enim semper.
+        <a href="#">Learn more...</a></p>
+    </div>
+    <div class="news-box">
+        <img src="https://images.unsplash.com/photo-1511224168669-bc30f722d5f8" alt="">
+        <h3>Special Reportage</h3>
+        <p>Curabitur mauris turpis, rhoncus vel maximus sit amet, finibus sed elit. Donec quis nisi a quam aliquam ornare.
+        <a href="#">Learn more...</a></p>
+    </div>
+
+  </div>
+</section>
+</div>
+</body>
+</html>

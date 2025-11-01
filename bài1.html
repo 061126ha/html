@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body {
+    background-color: #f6f6f6;/*màu nền toàn trang*/
+    font-family: Arial;/*kiểu chữ toàn trang*/
+  }
+  .card {
+    width: 350px; /*chiều rộng của khung*/
+    background: white;/*màu nền*/
+    padding: 20px;/*khoảng cách giữa nội dung và viền*/
+    margin: 30px auto;/*khoảng cách bên ngoài, giúp căn giữa*/
+    border: 1px sodid #ddd;/*viền mỏng xám nhạt*/
+    border-radius: 10px;/*bo góc mềm*/
+    text-align: center;/*căn giữa các phần tử*/
+  }
+  h1 { 
+    color: #d62828;/*màu sắc chữ*/
+    font-size: 32px;/*cỡ chữ*/
+    text-align: center;/*căn giữa*/
+  }
+  .btn {
+    padding: 10px 20px;/*khoảng cách giữa nd và viền*/
+    background-color: #007bff;/*màu nền*/
+    color: white;/*màu chữ*/
+    border: none; /*bỏ viền nút*/
+    border-radius: 5px;/*bo góc*/
+    cursor: pointer;/*khi đưa chuột vào nút biến thành bàn tay*/
+    font-size: 16px;/*cỡ chữ*/
+  }
+  .btn:hover {
+    background-color: #0056b3;/*đổi màu khi di chuột vào*/
+  }
+  p {
+    color: purple;/*màu sắc chữ*/
+    font-size: 20px;/*cỡ chữ*/
+
+  }
+  .box {
+    
+    background: lightpink;/*màu nền*/
+    padding: 12px 25px;/*khoảng cách trong*/
+    border: none;/*viền đỏ*/
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    margin: 20px;/*khoảng cách ngoài giữa các box*/
+  }
+  .box:hover {
+    background-color: red;
+  }
+  .menu {
+    list-style: none;/*xóa dấu chấm*/
+    padding: 0;/*khoảng cách trong*/
+    margin: 0;/*khoảng cách ngoài*/
+  }
+  .menu > li /*chọn các thẻ trực tiếp bên trong menu*/ {
+    position: relative;/*đặt vi trí tương đối*/
+    display: inline-block;/*block-xuống dòng, inline-block: hiển thị nằm ngang*/
+    padding: 10px 15px;/*khoảng cách bên trong*/
+    background-color: lightpink;
+    cursor: pointer;/*khi đưa chuột hiện thành bàn tay*/
+    color: white;
+    font-weight: bold;/*chữ đậm hơn*/
+    border-radius: 5px;/*bo góc nhẹ*/
+  }
+  .menu li ul {
+    display: none;/*ẩn khỏi giao diện*/
+    position: absolute;
+    list-style: none;/*bỏ dấu chấm*/
+    background-color: pink;
+    padding: 10px; margin: 0px;
+    top: 35px; left: 0;
+    border-radius: 5px;/*bo góc*/
+  }
+  .menu li:hover ul {
+    display: block;
+  }
+  .menu li ul li {
+    padding: 8px;
+    background: white;
+    color: black;
+    border-radius: 5px;
+    margin-bottom: 5px;
+  }
+  .menu li ul li:hover {
+    background: lightgray;
+  }
+  
+</style>
+<body>
+  <ul class="menu">
+  <li>Services ▼
+    <ul>
+      <li>Service 1</li>
+      <li>Service 2</li>
+      <li>Service 3</li>
+    </ul>
+  </li>
+  </ul>
+  <div class="box">Em là BOX nè</div>
+  <div class="box">Em là BOX thứ 2</div>
+  <div class="card">
+    <h1>Chào mình là Hải An 👋</h1>
+    <p>Mình đang học lập trình web!</p>
+    <button class="btn">Nhấn thử nè</button>
+  </div>
+  <h1>Giới thiệu bản thân</h1>
+  <p>cntt</p>
+  <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fnoithatbinhminh.com.vn%2Fanh-dep%2F&psig=AOvVaw0GhSbXvv2bfhTsqyG13vxh&ust=1761938819439000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNj6pt7TzJADFQAAAAAdAAAAABAE/200">
+</body>
+</html>

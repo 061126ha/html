@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.banner {
+    position: relative; /*con dựa vào vị trí của cha*/
+    width: 800px; /*chiều rộng*/
+}  
+.banner img {
+    width: 100%;
+    border-radius: 10px;
+}
+.menu {
+    list-style: none; /*bỏ dấu chấm*/
+    display: flex; /*menu nằm ngang*/
+    gap: 20px; /*tạo khoảng cách giữa các menu*/
+    position: absolute; /*menu con theo cha đứng tự do*/
+    top: 10px; /*đẩy menu cách mép ảnh*/
+    right: 20px; /*đẩy menu sang trái*/
+}
+.menu li {
+    color: white;
+    font-weight: bold; /*chữ đậm hơn*/
+    cursor: pointer; /*di chuột vào hiện bàn tay*/
+    position: relative; /*con dựa vào vị trí của cha*/
+    font-size: 18px; /*kích thước chữ*/
+}
+.menu li ul {
+    display: none; /*ẩn menu con*/
+    position: absolute;
+    top: 25px; /*đẩy menu con xuống*/
+    left: 0; /* bắt đầu mép trái*/
+    background: pink;
+    padding: 10px;
+    list-style: none;
+    border-radius: 5px;   
+}
+menu li ul li {
+    padding: 5px 10px;
+    color: black;
+    border-radius: 5px;
+}
+.menu li ul li:hover {
+  background: lightgray;
+}
+.menu li:hover ul {
+  display: block; /*menu con hiện ra*/
+}
+</style>
+<body>
+    <div class="banner">
+        <img src="https://images.pexels.com/photos/2486168/pexels-photo-2486168.jpeg" alt="banner">
+        <ul class="menu">
+            <li>Home</li>
+            <li>About</li>
+            <li>
+                Services
+                <ul>
+                    <li>Service 1</li>
+                    <li>Service 2</li>
+                    <li>Service 3</li>
+                </ul>
+            </li>
+            <li>Contact</li>
+        </ul>
+    </div>
+</body>
+</html>
